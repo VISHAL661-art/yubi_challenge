@@ -1,6 +1,6 @@
 # SUBMISSION — Autonomous Portfolio Management System
 
-**Problem Number & Title:** Problem [Number] – Autonomous Portfolio Management System
+**Problem Number & Title:** Autonomous Portfolio Management System
 
 **Candidate Name:** Vishal Kumar
 
